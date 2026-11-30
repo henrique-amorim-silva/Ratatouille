@@ -26,6 +26,8 @@ import { frangoGrelhadoComLegumes } from './frangoGrelhadoComLegumes'
 import { sopaCremosaDeAbobora } from './sopaCremosaDeAbobora'
 import { omeleteDeFornoComLegumes } from './omeleteDeFornoComLegumes'
 import { tigelaDeGraoDeBico } from './tigelaDeGraoDeBico'
+import { paoRecheadoFrangoRequeijao } from './paoRecheadoFrangoRequeijao'
+import { ratatouille } from './ratatouille'
 
 export const receitas = [
   boloDeCenoura,
@@ -55,4 +57,6 @@ export const receitas = [
   sopaCremosaDeAbobora,
   omeleteDeFornoComLegumes,
   tigelaDeGraoDeBico,
+  paoRecheadoFrangoRequeijao,
+  ratatouille,
 ].map((receita) => recipeSchema.parse(receita))
